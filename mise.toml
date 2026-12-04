@@ -9,5 +9,5 @@
 # together.
 [tools]
 node = "24.23.0"
-"aqua:go-task/task" = "3.54.0"
+"aqua:go-task/task" = "3.55.0"
 "aqua:j178/prek" = "0.5.12"
