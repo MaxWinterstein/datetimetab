@@ -43,7 +43,7 @@ jobs:
       # The Node that CI just tested with, from mise.toml.
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.12.14
+          version: 2026.12.15
 
       # No npm ci: the build is plain Node and needs no dependencies.
       - run: node tools/build-web.mjs
